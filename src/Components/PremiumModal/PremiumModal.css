@@ -1,0 +1,87 @@
+/* Premium Modal Container */
+.premium-modal .modal-content {
+  border-radius: 16px !important;
+  box-shadow: 0px 8px 40px rgba(0, 0, 0, 0.25);
+  border: none;
+  overflow: hidden;
+  animation: scaleUp 0.3s ease;
+}
+
+/* Zoom Animation */
+@keyframes scaleUp {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Gradient Header */
+.modal-header-gradient {
+  background: linear-gradient(135deg, #ff9800, #ffb84d);
+  padding: 25px;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+.modal-title-premium {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Icon Box */
+.modal-icon {
+  font-size: 45px;
+  margin-bottom: 10px;
+  background: white;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  color: #ff9800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px auto;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.6);
+}
+
+/* Description */
+.modal-desc {
+  font-size: 16px;
+  color: #444;
+  line-height: 26px;
+}
+
+/* Bullet Points */
+.modal-points {
+  margin-top: 20px;
+  padding-left: 20px;
+}
+
+.modal-points li {
+  margin-bottom: 10px;
+  color: #555;
+  font-size: 15px;
+}
+
+/* CTA Button */
+.cta-btn {
+  background: #ff9800;
+  border: none;
+  padding: 10px 20px;
+  font-size: 17px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background: #e58a00;
+  transform: translateY(-2px);
+}

@@ -1,0 +1,61 @@
+.home-services-section {
+  padding: 50px 0;
+}
+
+.service-title {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* LEFT SIDE SERVICES */
+.left-services .service-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 22px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  background: #fff;
+  cursor: pointer;
+  box-shadow: 0px 3px 12px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.left-services .service-item span {
+  font-size: 18px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* Hover premium effect */
+.left-services .service-item:hover {
+  transform: translateX(8px);
+  background: #ffeed8;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.15);
+}
+
+/* RIGHT SIDE IMAGE */
+.right-image img {
+  width: 100%;
+  height: 380px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0px 4px 18px rgba(0,0,0,0.15);
+  transition: opacity 0.4s ease-in-out;
+}
+
+/* Fade animation when image changes */
+.right-image img {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

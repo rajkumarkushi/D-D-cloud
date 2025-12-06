@@ -1,0 +1,54 @@
+/* ---------------- HERO SECTION ---------------- */
+.services-hero {
+  background: linear-gradient(135deg, #ff9800, #ffbd59);
+  padding: 70px 0;
+  text-align: center;
+  color: white;
+  border-radius: 0 0 30px 30px;
+}
+
+.services-hero h1 {
+  font-size: 48px;
+  font-weight: 800;
+}
+
+.services-hero p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* ---------------- SERVICE CARDS ---------------- */
+.service-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.service-icon {
+  margin-bottom: 15px;
+}
+
+.know-more-btn {
+  margin-top: 15px;
+  border: none;
+  background: #ff8a00;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.know-more-btn:hover {
+  background: #e57c00;
+  transform: translateX(5px);
+}

@@ -1,0 +1,108 @@
+.services-wrapper {
+  font-family: "Poppins", sans-serif;
+}
+
+/* ⭐ HERO SECTION */
+.services-hero {
+  height: 380px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.services-hero::after {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+  position: relative;
+  color: #fff;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  font-weight: 600;
+}
+
+.hero-content p {
+  max-width: 650px;
+  margin: 10px auto;
+  font-size: 18px;
+}
+
+/* ⭐ SERVICES SECTION */
+.services-section {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.services-title {
+  font-size: 32px;
+  color: #0099cc;
+  margin-bottom: 30px;
+}
+
+/* WRAPPER */
+.services-content-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* ⭐ BLUE INFO BOX */
+.services-info-box {
+  flex: 1;
+  min-width: 280px;
+  background: #00a2e8;
+  padding: 30px;
+  color: #fff;
+  border-radius: 12px;
+}
+
+.services-info-box p {
+  line-height: 1.6;
+}
+
+.readmore-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #007bb6;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ⭐ SERVICES GRID */
+.services-grid {
+  flex: 2;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.service-card {
+  background: #f3f3f3;
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.service-card img {
+  width: 40px;
+  margin-bottom: 10px;
+}
+
+.service-card h3 {
+  font-size: 17px;
+  color: #333;
+}
